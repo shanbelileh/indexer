@@ -29,13 +29,13 @@ echo "Running jpackage..."
 jpackage \
   --type app-image \
   --name Indexer \
-  --app-version 1.0.0 \
+  --app-version 1.0.2 \
   --vendor "MOHammad" \
   --input input \
   --main-jar indexer.jar \
   --java-options "--enable-native-access=ALL-UNNAMED" \
   --java-options "-Dspring.profiles.active=prod" \
-  --java-options "-Dspring.config.additional-location=optional:file:\${user.home}/.indexer/" \
+  --java-options "-Dspring.config.additional-location=optional:file:./app/,optional:file:${user.home}/.indexer/" \
   --icon src/main/resources/indexer.png \
   --dest installer
 
