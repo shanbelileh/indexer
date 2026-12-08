@@ -18,7 +18,7 @@ echo Running jpackage...
 jpackage  ^
   --type exe  ^
   --name Indexer ^
-  --app-version 1.0.0  ^
+  --app-version 1.0.1  ^
   --vendor "MOHammad" ^
   --input input ^
   --main-jar indexer.jar  ^

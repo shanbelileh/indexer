@@ -24,9 +24,10 @@ indexer:
   # Only files with these extensions are indexed (no leading dot, case-insensitive).
   extensions:
     - txt
-    #   - md
+    - md
     - java
     - kt
+    - dart
     - xml
     - yml
     - yaml
